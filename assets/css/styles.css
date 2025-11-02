@@ -1,0 +1,99 @@
+/* styles.css - custom styling */
+:root{
+  --primary: #0d6efd;
+  --hero-height: 56vh;
+}
+
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:#fff;
+  color:#222;
+}
+
+/* Hero */
+.hero{
+  background: linear-gradient(180deg, rgba(13,110,253,0.25), rgba(0,0,0,0.25)), url('../img/1.jpg') center/cover no-repeat;
+  height: var(--hero-height);
+  min-height: 420px;
+  display:block;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.35);
+}
+
+/* Cards */
+.card-img-top{
+  height: 190px;
+  object-fit: cover;
+}
+
+/* Footer small */
+footer small{opacity:.9;}
+
+/* Responsive tweaks */
+@media (max-width: 768px){
+  :root{ --hero-height: 40vh; }
+  .card-img-top{ height:160px; }
+}
+
+/* ---- Gallery Image Size Fix ---- */
+.gallery-img {
+  width: 100%;
+  height: 200px;          /* desired uniform height */
+  object-fit: cover;      /* crop image to fit same box */
+  border-radius: 8px;
+}
+@media (min-width: 768px) {
+  .gallery-img {
+    height: 250px;        /* thoda bada on desktop */
+  }
+}
+.gallery-img {
+  transition: transform 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+/* ----------- Gallery Section Style ----------- */
+.gallery-img {
+  width: 100%;
+  height: 220px;            /* uniform height */
+  object-fit: cover;        /* crops images neatly */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover zoom effect */
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive adjustment */
+@media (min-width: 992px) {
+  .gallery-img {
+    height: 260px;
+  }
+}
+/* ---------- Tours Page Cards Fix ---------- */
+.tour-img {
+  width: 100%;
+  height: 220px;            /* sab images ek hi height me */
+  object-fit: cover;        /* image ko crop karke box me fit karega */
+  border-radius: 6px 0 0 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tour-img:hover {
+  transform: scale(1.05);   /* hover zoom effect */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+@media (min-width: 992px) {
+  .tour-img {
+    height: 260px;          /* desktop pe thoda bada */
+  }
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}

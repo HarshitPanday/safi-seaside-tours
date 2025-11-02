@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Safi Seaside Tours</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+
+  <style>
+    /* -------- Contact Page Custom Styling -------- */
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .contact-section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 40px;
+    }
+
+    .contact-section h1,
+    .contact-section h3 {
+      color: #0d6efd;
+    }
+
+    .form-control {
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .btn-primary {
+      border-radius: 8px;
+      padding: 10px 18px;
+    }
+
+    .accordion-button {
+      border-radius: 6px !important;
+    }
+
+    iframe {
+      border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <img src="assets/img/3.jpg" alt="logo" width="42" height="42" class="rounded-circle me-2">
+      <a class="navbar-brand fw-bold" href="index.html">Safi Seaside Tours</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu4">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu4">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <main class="py-5">
+    <div class="container">
+      <div class="contact-section">
+        <div class="row g-5 align-items-start">
+          <!-- Left: Contact Form -->
+          <div class="col-md-6">
+            <h1 class="h4 mb-3 fw-bold">Get in Touch</h1>
+            <p class="text-muted mb-4">
+              Have questions or want to book a private tour?  
+              Fill the form below or contact us directly!
+            </p>
+            <p><strong>Phone:</strong> +1 (902) 402-7263<br>
+               <strong>Email:</strong> info@safiseasidetours.ca<br>
+               <strong>WhatsApp:</strong> +1 (902) 402-7263
+            </p>
+
+            <form id="contactForm" class="mt-3">
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input class="form-control" id="contactName" placeholder="Enter your name" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="contactEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" id="contactMessage" placeholder="Write your message..." required></textarea>
+              </div>
+              <button class="btn btn-primary w-100" type="submit">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Right: FAQ + Map -->
+          <div class="col-md-6">
+            <h3 class="h5 fw-bold mb-3">Frequently Asked Questions</h3>
+
+            <div class="accordion mb-4" id="faqAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    How do I book?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Use the Book button on any tour card or send us a message with your preferred date and group size.</div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    What is the cancellation policy?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Free cancellation up to 48 hours before departure. For last-minute cancellations, a small fee may apply.</div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Are meals included?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Local snacks included on selected tours. Lunch is optional — we’ll recommend great local spots.</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="h6 fw-bold mb-3">Find Us on the Map</h3>
+            <div class="ratio ratio-16x9">
+              <iframe
+                src="https://maps.google.com/maps?q=Halifax,%20Nova%20Scotia&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <small>© 2025 Safi Seaside Tours — All Rights Reserved</small>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
